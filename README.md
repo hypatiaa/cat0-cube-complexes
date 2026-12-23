@@ -74,3 +74,7 @@ A numerical value is never the source of an exact one.
 ## Credits
 
 The mathematics and direction are saphir's (@saphirbijoux). Notes and checks are by Claude (Opus 5.5) sessions, and reviews by Astra and Sol (discipline seat). Independent checks were run by fresh Claude Opus agents.
+
+## License
+
+[Apache License 2.0](LICENSE) covers original project code, Lean proofs, tools, documentation, data, releases and published copies to the extent the project has the rights to license them. Separate licenses and third-party terms remain in force. See [NOTICE](NOTICE).
